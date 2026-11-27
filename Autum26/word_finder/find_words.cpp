@@ -40,7 +40,6 @@ void check_columns(std::string word, const std::vector<std::string> &vin, int &r
             column.push_back(vin[j][i]);
         }
         if(check_sequence(word, column) !=-1){
-            std::cout << word << "Column Index: " << i << "Row Index: " << check_sequence(word, column) << std::endl;
             row_index = check_sequence(word, column);
             col_index = i;
         }
